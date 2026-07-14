@@ -1,0 +1,51 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-neon: #ccff00;
+  --color-surface: #1e1e1e;
+  --color-bg-main: #121212;
+  --color-border-subtle: #333333;
+}
+
+.neon-glow {
+  box-shadow: 0 0 15px rgba(204, 255, 0, 0.15);
+}
+
+.neon-border {
+  border: 1px solid #ccff00;
+}
+
+.text-neon {
+  color: #ccff00;
+}
+
+.bg-neon {
+  background-color: #ccff00;
+}
+
+.bg-surface {
+  background-color: #1e1e1e;
+}
+
+.card-hover:hover {
+  background-color: #2a2a2a;
+}
+
+/* Custom modern scrollbars for our lists, hidden for extreme slickness as requested by design but interactive */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide standard HTML datepicker calendar icons to keep consistent custom UI styling */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.8) sepia(1) saturate(5) hue-rotate(45deg);
+  cursor: pointer;
+}
